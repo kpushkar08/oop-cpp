@@ -1,19 +1,22 @@
 # Object-Oriented Programming in C++ (`oop-cpp`)
 
-Clean, modular **C++17** implementations covering core object-oriented design principles, memory management, polymorphism, generic programming, and a capstone polymorphic ledger engine.
+![Language](https://img.shields.io/badge/language-C%2B%2B17-blue)
+![Build](https://img.shields.io/badge/build-Makefile-green)
+![Focus](https://img.shields.io/badge/focus-OOP%20%7C%20Interviews%20%7C%20Learning-orange)
 
-> **New to this?** Object-Oriented Programming (OOP) is a way of writing programs by bundling **data** and the **actions** on that data into a single unit called an *object*. Think of a `BankAccount`: it holds a balance and owner (data) and knows how to deposit and withdraw (actions). This repo shows how every major OOP idea works in C++, step by step, with small and readable programs.
+Clean, modular C++17 implementations covering core object-oriented design principles, memory management, polymorphism, generic programming, and a capstone polymorphic ledger engine.
+
+> **New to this?** Object-Oriented Programming (OOP) is a way of writing code by bundling *data* and the *actions on that data* into units called **objects**. Think of a `BankAccount`: it stores a balance and knows how to deposit and withdraw. This repo teaches OOP step by step, with small, readable C++ programs, ending in a mini banking system that uses everything you've learned.
 
 ---
 
 ## Table of Contents
 
 - [Who Is This For?](#who-is-this-for)
-- [OOP in Everyday Life](#oop-in-everyday-life)
 - [Repository Structure](#repository-structure)
-- [Learning Path](#learning-path)
+- [OOP Concepts in Everyday Terms](#oop-concepts-in-everyday-terms)
+- [Suggested Learning Path](#suggested-learning-path)
 - [Build & Run](#build--run)
-- [Sample Output](#sample-output)
 - [FAQ](#faq)
 - [Glossary](#glossary)
 - [Contributing](#contributing)
@@ -24,29 +27,10 @@ Clean, modular **C++17** implementations covering core object-oriented design pr
 
 ## Who Is This For?
 
-- Students learning OOP in college (C++ is the main language in many syllabi)
-- Beginners moving from basic C or C++ to classes and objects
-- Anyone revising for technical interviews or exams
-- Developers who want to see *what happens behind the scenes* (memory, vtables, copy semantics)
-
----
-
-## OOP in Everyday Life
-
-| Concept | Everyday analogy |
-| :--- | :--- |
-| Class | A blueprint for a house |
-| Object | An actual house built from that blueprint |
-| Constructor | Building and setting up the house |
-| Destructor | Demolishing it and cleaning up the site |
-| Deep copy | Photocopying a document (two independent copies) |
-| Shallow copy | Two people sharing one notebook (edit one, both change) |
-| Operator overloading | Teaching `+` to add your own types, like two money amounts |
-| Inheritance | A child inheriting traits from parents |
-| Polymorphism | A "Play" button that does the right thing for music, video, or a podcast |
-| Abstract class / interface | A contract: "anything that is a Shape must be able to compute its area" |
-| Template | A cookie cutter that works for any dough (`int`, `double`, `string`) |
-| Exception | A fire alarm: it signals a problem and lets someone else decide how to respond |
+- Students learning C++ and OOP in college
+- Beginners who want to understand *how* OOP works, not just use it
+- Anyone revising before a technical interview
+- Developers coming from Java or Python who want to see what happens under the hood
 
 ---
 
@@ -62,75 +46,66 @@ Clean, modular **C++17** implementations covering core object-oriented design pr
 
 ---
 
-## Learning Path
+## OOP Concepts in Everyday Terms
 
-Follow the numbering. Each module builds on the one before it.
+| Concept | Everyday analogy |
+| :--- | :--- |
+| Class | A blueprint for a house |
+| Object | An actual house built from that blueprint |
+| Constructor / Destructor | Moving into a house / handing back the keys and cleaning up |
+| Deep Copy | Photocopying a whole document, so edits to the copy don't touch the original |
+| Operator Overloading | Teaching `+` to add two of *your* things (like two `Money` amounts) |
+| Inheritance | A child inheriting traits from a parent, then adding its own |
+| Polymorphism | A "Play" button that does the right thing for music, video, or a podcast |
+| Abstract Class | A job description: it says what must be done, not how |
+| Template | A cookie cutter that works for any dough (`int`, `double`, `string`) |
+| Exception | A fire alarm: it signals a problem so someone else can decide how to react |
+
+---
+
+## Suggested Learning Path
 
 ```
-01 Classes & Constructors
-        ↓
-02 Operator Overloading
-        ↓
-03 Inheritance & Polymorphism
-        ↓
-04 Templates & Exceptions
-        ↓
-05 Mini System Project (uses everything above)
+01 Classes & Constructors  →  02 Operator Overloading  →  03 Inheritance & Polymorphism
+        →  04 Templates & Exceptions  →  05 Mini System Project
 ```
+
+Each module builds on the one before it. The capstone (`05`) combines everything, so it makes the most sense once you've seen the earlier modules.
 
 ---
 
 ## Build & Run
 
-### What you need
+**Requirements:** a C++17 compiler (GCC, Clang, or MSVC) and `make`.
 
-- A **C++17** compiler: GCC, Clang, or MSVC
-- `make`
-
-| OS | How to get the tools |
-| :--- | :--- |
-| **Linux** | `sudo apt install g++ make` |
-| **macOS** | `xcode-select --install` |
-| **Windows** | Install [MSYS2](https://www.msys2.org/) (then `pacman -S mingw-w64-ucrt-x86_64-gcc make`) or use [WSL](https://learn.microsoft.com/windows/wsl/install) |
-
-### Get the code
+### 1. Get the code
 
 ```bash
 git clone https://github.com/kpushkar08/oop-cpp.git
 cd oop-cpp
 ```
 
-No git? On GitHub, click the green **Code** button, then **Download ZIP**, and extract it.
+No git? Click the green **Code** button on GitHub, choose **Download ZIP**, extract it, and open a terminal in that folder.
 
-### Compile everything
+### 2. Build everything
 
 ```bash
 make
 ```
 
-### Run the capstone project
+### 3. Run the capstone project
 
 ```bash
 ./bin/05-mini-system-project/banking_ledger_system
 ```
 
-On Windows (PowerShell), use the `.exe` form:
+### Platform notes
 
-```powershell
-.\bin\05-mini-system-project\banking_ledger_system.exe
-```
-
-> Run commands from the **repository root** so that file paths (like the CSV ledger file) resolve correctly.
-
----
-
-## Sample Output
-
-Add a short snippet or screenshot here so beginners know what "success" looks like. For example:
-
-```text
-<paste the first few lines of your banking_ledger_system output here>
-```
+| Platform | How to get a compiler and `make` |
+| :--- | :--- |
+| **Linux** | `sudo apt install build-essential` |
+| **macOS** | `xcode-select --install` |
+| **Windows** | Install [MSYS2](https://www.msys2.org/) or use WSL, then run the commands above. In PowerShell, run executables as `.\program.exe` instead of `./program`. |
 
 ---
 
@@ -139,7 +114,7 @@ Add a short snippet or screenshot here so beginners know what "success" looks li
 <details>
 <summary><b>What is Object-Oriented Programming (OOP), in simple words?</b></summary>
 
-OOP means organizing code around "objects" instead of loose functions. A `BankAccount` has data (balance, owner) and actions (deposit, withdraw) bundled together in one unit called a class. This keeps big programs tidy, reusable, and harder to break.
+OOP means organizing code around "objects" instead of loose functions. Think of a `BankAccount`: it has data (balance, owner) and actions (deposit, withdraw) bundled together in one unit called a class. This keeps big programs tidy, reusable, and harder to break.
 </details>
 
 <details>
@@ -157,13 +132,13 @@ If your class manages memory itself (using `new`/`delete`), you must write three
 <details>
 <summary><b>What is a deep copy vs a shallow copy?</b></summary>
 
-A shallow copy copies only the pointer, so both objects point to the same data. Changing one changes the other, and deleting one breaks the other. A deep copy creates fresh memory and copies the actual data, so each object is independent.
+A shallow copy copies only the pointer, so both objects point to the same data (changing one changes the other, and deleting one breaks the other). A deep copy creates fresh memory and copies the actual data, so each object is independent.
 </details>
 
 <details>
 <summary><b>What is operator overloading?</b></summary>
 
-It lets your own classes work with symbols like `+`, `*`, `==`, and `<<`. With overloading you can write `a + b` for two of your objects or `std::cout << account` to print one, instead of calling clunky functions.
+It lets your own classes work with symbols like `+`, `*`, `==`, and `<<`. For example, with overloading you can write `a + b` for two `Matrix` objects or `cout << account` to print one, instead of calling clunky functions.
 </details>
 
 <details>
@@ -175,55 +150,49 @@ Polymorphism means one interface, many behaviors. A `Shape*` pointer can point t
 <details>
 <summary><b>Why do I need a virtual destructor?</b></summary>
 
-If you delete a derived object through a base class pointer and the destructor isn't `virtual`, only the base part is cleaned up and the derived part leaks. Making the base destructor `virtual` fixes this.
+If you delete a derived object through a base class pointer and the destructor isn't `virtual`, only the base part is cleaned up. The derived part leaks memory. Making the base destructor `virtual` fixes this.
 </details>
 
 <details>
 <summary><b>What is the Diamond Problem?</b></summary>
 
-It happens when class `D` inherits from `B` and `C`, and both `B` and `C` inherit from `A`. Without care, `D` ends up with two copies of `A`, causing ambiguity. **Virtual inheritance** makes sure `D` gets only one shared copy of `A`.
+It happens when class D inherits from B and C, and both B and C inherit from A. Without care, D ends up with two copies of A, causing ambiguity. **Virtual inheritance** makes sure D gets only one shared copy of A.
 </details>
 
 <details>
 <summary><b>What are templates and why use them?</b></summary>
 
-Templates let you write code once for any data type. Your `Stack<T>` works for `int`, `double`, or `std::string` without rewriting the class. The compiler generates the right version for each type you use.
+Templates let you write code once for any data type. Your `Stack<T>` works for `int`, `double`, or `string` without rewriting the class three times. The compiler generates the right version for each type you use.
 </details>
 
 <details>
 <summary><b>Why custom exceptions instead of just printing errors?</b></summary>
 
-Exceptions separate "something went wrong" from "how to handle it." A banking program can throw an `InsufficientFundsException`, and the caller decides whether to show a message, retry, or stop. Inheriting from `std::runtime_error` also gives you a standard `.what()` message for free.
+Exceptions separate "something went wrong" from "how to handle it." For example, a banking program can throw an `InsufficientFundsException`, and the caller decides whether to show a message, retry, or stop. Inheriting from `std::runtime_error` also gives you a standard `.what()` message for free.
 </details>
 
 <details>
-<summary><b>Do I need to know C or C++ before this?</b></summary>
+<summary><b>Do I need to know C before learning this?</b></summary>
 
-Basic C or C++ (variables, loops, functions, arrays) is enough. Pointers help in module 01, and the code shows how they are used.
+Basic C or C++ (variables, loops, functions, arrays) is enough. Pointers are helpful for module 01, but the code shows how they're used.
 </details>
 
 <details>
 <summary><b>Where should I start?</b></summary>
 
-Follow the numbering: `01` → `02` → `03` → `04` → `05`. The capstone `05-mini-system-project` combines everything, so it makes the most sense after the earlier modules.
+Follow the numbering: `01` → `02` → `03` → `04` → `05`. The capstone `05-mini-system-project` combines everything, so it makes the most sense after you've seen the earlier modules.
 </details>
 
 <details>
 <summary><b>The program can't find my CSV file. What's wrong?</b></summary>
 
-The ledger reads and writes CSV files relative to where you run the program. Run it from the repository root as shown in [Build & Run](#build--run), or check the file path in the source code.
+The ledger reads and writes CSV files relative to where you run the program. Run it from the repo root (as shown above), or check the file path in the source code.
 </details>
 
 <details>
-<summary><b>Can I copy this code for assignments or interviews?</b></summary>
+<summary><b>Can I reuse this code or contribute?</b></summary>
 
-Use it to learn and practice. For assignments, understand the code and write it in your own way. For interviews, practice until you can write and explain every line yourself.
-</details>
-
-<details>
-<summary><b>I found a bug or have a better idea. What should I do?</b></summary>
-
-Open an **Issue** or send a **Pull Request**. Contributions are welcome.
+Use it to learn and practice, and write your own versions for assignments. Bug reports and improvements are welcome through **Issues** or **Pull Requests**.
 </details>
 
 ---
@@ -236,43 +205,43 @@ Open an **Issue** or send a **Pull Request**. Contributions are welcome.
 | **Object** | A real instance created from a class |
 | **Constructor** | Special function that runs when an object is created |
 | **Destructor** | Special function that runs when an object is destroyed |
-| **Rule of Three** | If you write one of destructor, copy constructor, or copy assignment, you almost always need all three |
-| **Deep copy** | Copy that duplicates the underlying data, not just the pointer |
-| **`static` member** | Belongs to the class itself, shared by all objects |
-| **`friend` function** | A non-member function allowed to access a class's private data |
-| **Operator overloading** | Giving operators like `+` or `<<` meaning for your own types |
+| **Rule of Three** | If you write one of destructor, copy constructor, or copy assignment, you probably need all three |
+| **Deep Copy** | Copying the actual data, not just the pointer to it |
+| **Operator Overloading** | Giving operators like `+` or `<<` meaning for your own classes |
 | **Inheritance** | A class reusing and extending another class |
-| **Virtual function** | A function whose version is chosen at runtime based on the real object type |
-| **Pure virtual function** | A virtual function with no body (`= 0`) that derived classes must implement |
-| **Abstract class** | A class with at least one pure virtual function; cannot be instantiated |
-| **vtable** | Hidden table C++ uses to find the right virtual function at runtime |
-| **Virtual inheritance** | Inheritance that avoids duplicate base copies (solves the Diamond Problem) |
+| **Polymorphism** | Calling the same function name and getting behavior that fits the actual object |
+| **Virtual Function** | A function that can be overridden and is resolved at runtime |
+| **Pure Virtual Function** | A virtual function with no body (`= 0`), which makes the class abstract |
+| **vtable** | A hidden table C++ uses to find the right virtual function at runtime |
+| **Abstract Class** | A class that can't be instantiated and exists to define an interface |
 | **Template** | Code written once that works for many data types |
-| **Exception** | An object thrown to signal an error, caught with `try`/`catch` |
-| **RAII** | Resource Acquisition Is Initialization: tie resource cleanup to object lifetime |
-| **Stream (`std::ostream`)** | A flow of data used for input/output, like `std::cout` or file output |
-| **CSV** | A simple text file format with comma-separated values |
+| **Exception** | A signal that something went wrong, handled with `try` / `catch` |
+| **`static` member** | A value shared by all objects of a class |
+| **`friend` function** | A function allowed to access a class's private members |
 
 ---
 
 ## Contributing
 
-1. Fork the repository
-2. Create a branch: `git checkout -b feature/my-improvement`
-3. Commit your changes and push
-4. Open a Pull Request
+Contributions are welcome.
 
-Please keep code in standard C++17 and compile cleanly with `-Wall -Wextra`.
+1. Fork the repository
+2. Create a branch: `git checkout -b feature/your-change`
+3. Commit your changes and push the branch
+4. Open a Pull Request describing what you changed
+
+Found a bug or have a question? Open an **Issue**.
 
 ---
 
 ## License
 
-Add your license here (for example, MIT) and include a `LICENSE` file in the repo root.
+Add a license file (for example, MIT) and mention it here, e.g. *"This project is licensed under the MIT License. See `LICENSE` for details."*
 
 ---
 
 ## Author
 
-**Pushkar Kumar**, B.Tech Computer Science & Engineering
-GitHub: [@kpushkar08](https://github.com/kpushkar08)
+**Pushkar Kumar** — B.Tech Computer Science & Engineering
+
+[GitHub Portfolio](https://github.com/kpushkar08)
