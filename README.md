@@ -243,4 +243,5 @@ Found a bug or have a question? Open an **Issue**.
 
 **Pushkar Kumar** — B.Tech Computer Science & Engineering
 
-[GitHub Portfolio](https://github.com/kpushkar08)
+[![GitHub](https://img.shields.io/badge/GitHub-@kpushkar08-181717?style=flat-square&logo=github)](https://github.com/kpushkar08)
+[![Portfolio](https://img.shields.io/badge/Portfolio-kpushkar.netlify.app-0EA5E9?style=flat-square)](https://kpushkar.netlify.app)
