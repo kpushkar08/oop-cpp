@@ -235,8 +235,7 @@ Found a bug or have a question? Open an **Issue**.
 ---
 
 ## License
-
-Add a license file (for example, MIT) and mention it here, e.g. *"This project is licensed under the MIT License. See `LICENSE` for details."*
+*This project is licensed under the MIT License. See `LICENSE` for details."*
 
 ---
 
